@@ -567,80 +567,6 @@ section{position:relative;padding-block:64px;scroll-margin-top:76px}
 }
 </style>
 
-<style data-polish>
-/* phone first: a garden of things, every thing wears its owner's tag */
-:root{--mute:#666D66;--pap:url(../media/tx-paper.webp);--cord:#8A6A3B;--out:cubic-bezier(.22,1,.36,1)}
-section{padding-block:72px}
-.lede{font-size:clamp(16px,4.2vw,18px);text-wrap:pretty}
-.badge{font-size:13px;padding:8px 13px}.badge .ic{font-size:14px}
-.card p,.small,.way p,.sst .v,.eu-cap,.qx,.ihr-clue,.nn-rule,.sv-rule,.cx-hint,.faq details p,.mc-note,.mc-ru,.dru,.nn-ru,.st-sent small,.qhint,.pr p,.fam-l p,.grow li,.mcard.txt p{font-size:15px}
-.meta small,.stat span,.ent small,.sp-l .bx,.way .ex small,.cx-sent small,.ihr-ex small,.mc-legend,.mc-auto,.cxc .gp,.frow small,.sw dl,.chip small,.cx-tabs button small,.tg-top,.tg-ru,.fcols,.fcols h6,.copy,.rt a,.mcard .tag,.mcard .tag i,.nn-akk{font-size:13px}
-.mc-lbl,.qn,.sw dt,.sv-arrow{font-size:12.5px;letter-spacing:.05em}
-.sw dt{opacity:.8}
-/* touch */
-.btn{min-height:50px;transition:background .2s,scale .18s var(--out),translate .18s var(--out)}
-.nav .btn{min-height:44px;font-size:14px}
-.chip{min-height:44px;font-size:14px}
-.say,.cxc .say{width:44px;height:44px}
-.cx-tabs button,.nn-tabs button{min-height:52px}
-.qo button,.faq summary{min-height:54px}
-.rt a{min-height:46px}
-.chip:active,.qo button:active,.sw:active,.cx-tabs button:active,.nn-tabs button:active,.dcard:active{scale:.98}
-@media (hover:hover){.btn:hover{translate:0 -2px}}
-/* paper */
-.card,.dcard,.split,.mc,.nn,.way,.eu-stage,.ihr-stage,.ihr-info,.st,.qz,.stat,.meta div,.mcard.txt,.grow li{background-image:var(--pap);background-size:256px}
-.fam-l,.sw{background-image:var(--pap);background-size:256px}
-.card,.dcard,.split,.mc,.st,.nn,.way,.fam,.pal,.trap{box-shadow:0 20px 30px -26px rgba(28,61,46,.6)}
-.card .over{background:var(--pap) 0 0/256px,#FBFCF6}
-.nav-in{background:#F3F5EF!important;backdrop-filter:none!important}
-.mcard{border-radius:14px;box-shadow:0 14px 18px -14px rgba(28,61,46,.55)}
-.marq{padding-bottom:18px}
-/* the tag: punched kraft label on a cord */
-.mcard .tag{left:10px;bottom:12px;border-radius:6px 14px 14px 6px;padding:11px 12px 11px 26px;min-height:44px;background:var(--pap) 0 0/200px,#F1E4C8;box-shadow:0 6px 10px -4px rgba(20,34,24,.6);rotate:-2.5deg;transform-origin:14px 50%}
-.mcard .tag::before{content:"";position:absolute;left:10px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#4f5b4a;box-shadow:0 0 0 2.5px #C9A866}
-.mcard .tag i{color:#5b5441}
-.sp-r,.dres .r{position:relative;padding-top:.2em}
-.sp-r::before,.dres .r::before{content:"";position:absolute;left:50%;top:.09em;width:.15em;height:.15em;margin-left:-.075em;border-radius:50%;background:var(--leaf-l);box-shadow:0 0 0 .035em #C9A866}
-.ent{box-shadow:0 8px 14px -12px rgba(28,61,46,.6)}
-.ent .av.pic{width:84px;height:84px;padding:4px;background:#fff;box-shadow:0 0 0 1px var(--line),0 8px 12px -6px rgba(28,61,46,.5)}
-.ent .av.pic img{width:100%;height:100%;border-radius:50%;object-fit:cover}
-.ent.own{justify-content:center}.ent.own .av{width:64px;height:64px;font-size:28px}
-.dsvg .p1{stroke:var(--cord);stroke-width:3;stroke-dasharray:none;animation:none}
-.dres{margin-top:66px;font-size:clamp(34px,9.6vw,44px)}
-.fly{position:absolute;left:0;top:0;z-index:4;pointer-events:none;font:600 26px/1 var(--f-h);border-radius:9px;padding:6px 9px 8px}
-.fly.r{background:var(--forest);color:#fff}.fly.e{background:var(--leaf-d);color:var(--forest)}
-.fly.e.none{width:22px;height:30px;padding:0;background:transparent;border:2.5px dashed var(--mid)}
-/* photos */
-.fam-r{background:#1f3527}.fam-r>img{opacity:.42;filter:grayscale(.4)}
-.card.img img{filter:saturate(.9)}
-.grow .img{border-radius:180px 180px var(--r) var(--r)}
-.g{white-space:nowrap}
-.orbit b{width:58px;height:58px;margin:-29px;font-size:14px}
-.ihr-stage{min-height:320px}
-.word{font-size:min(21vw,340px)}
-@media (max-width:759px){
-  .hero{padding-top:28px}
-  .hero .cta-row .btn{flex:1 1 44%;padding-inline:12px}
-  .meta{margin-top:20px}.marq{margin-top:24px}
-  .st-ctl .btn,.cx-more .btn,.qnext{flex:1;width:100%}
-  .cxc{min-height:140px;padding:12px}.cxc .say{right:4px;top:4px}
-  .grow .cta-row .btn{flex:1 1 100%}
-}
-@media (min-width:760px){section{padding-block:96px}}
-.mcard{width:196px}
-.mcard .tag{flex-direction:column;align-items:flex-start;justify-content:center;gap:4px;white-space:nowrap;padding-block:9px}
-.frow>span{white-space:nowrap}.frow small{font-size:12px;letter-spacing:0}
-@media (min-width:760px){.mcard{width:220px}}
-.mc,.st,.qz,.ihr-info,.grow li{background-image:none}
-/* edges:start */
-/* every form of mein stays inside its card */
-.frow{min-width:0;gap:6px}.frow small,.fam-r .sub{font-size:13px}
-@media (max-width:379px){.frows{grid-template-columns:minmax(0,1fr)}}
-.faq details:not([open])>p{display:none}
-@media (min-width:760px){.eu-stage{display:flex;flex-direction:column;align-items:center;justify-content:center}.eu-cap{min-height:0}}
-.nn-akk small{font-size:13px}
-/* edges:end */
-</style>
 </head>
 <body>
 
@@ -734,21 +660,21 @@ section{padding-block:72px}
   <div class="marq" id="marq" aria-label="Примеры">
     <div class="mtrack">
       <!-- set A -->
-      <div class="mcard"><img src="../media/ph-hill.webp" alt="" width="440" height="503"><button class="tag" data-say="mein Hügel">mein Hügel <i>мой холм</i></button></div>
+      <div class="mcard"><img src="../media/g-hills.webp" alt="" width="1200" height="800"><button class="tag" data-say="mein Hügel">mein Hügel <i>мой холм</i></button></div>
       <div class="mcard"><img src="../media/g-leaf.webp" alt="" width="900" height="900"><button class="tag" data-say="dein Blatt">dein Blatt <i>твой лист</i></button></div>
       <div class="mcard txt"><b>unser Garten</b><p>Хозяин даёт корень. Вещь даёт окончание. Вся тема в одной строке.</p></div>
-      <div class="mcard"><img src="../media/ph-tree.webp" alt="" width="600" height="750"><button class="tag" data-say="sein Baum">sein Baum <i>его дерево</i></button></div>
-      <div class="mcard"><img src="../media/ph-meadow.webp" alt="" width="440" height="503"><button class="tag" data-say="ihre Wiese">ihre Wiese <i>её луг</i></button></div>
-      <div class="mcard"><img src="../media/ph-plants.webp" alt="" width="440" height="503"><button class="tag" data-say="eure Pflanzen">eure Pflanzen <i>ваши растения</i></button></div>
-      <div class="mcard"><img src="../media/ph-park.webp" alt="" width="440" height="503"><button class="tag" data-say="Ihr Park">Ihr Park <i>Ваш парк</i></button></div>
+      <div class="mcard"><img src="../media/g-tree.webp" alt="" width="900" height="1100"><button class="tag" data-say="sein Baum">sein Baum <i>его дерево</i></button></div>
+      <div class="mcard"><img src="../media/g-grass.webp" alt="" width="900" height="900"><button class="tag" data-say="ihre Wiese">ihre Wiese <i>её луг</i></button></div>
+      <div class="mcard"><img src="../media/g-swirl.webp" alt="" width="900" height="900"><button class="tag" data-say="eure Pflanzen">eure Pflanzen <i>ваши растения</i></button></div>
+      <div class="mcard"><img src="../media/g-moss.webp" alt="" width="900" height="900"><button class="tag" data-say="Ihr Park">Ihr Park <i>Ваш парк</i></button></div>
       <!-- set B (duplicate for loop) -->
-      <div class="mcard" aria-hidden="true"><img src="../media/ph-hill.webp" alt="" width="440" height="503"><span class="tag">mein Hügel <i>мой холм</i></span></div>
+      <div class="mcard" aria-hidden="true"><img src="../media/g-hills.webp" alt="" width="1200" height="800"><span class="tag">mein Hügel <i>мой холм</i></span></div>
       <div class="mcard" aria-hidden="true"><img src="../media/g-leaf.webp" alt="" width="900" height="900"><span class="tag">dein Blatt <i>твой лист</i></span></div>
       <div class="mcard txt" aria-hidden="true"><b>unser Garten</b><p>Хозяин даёт корень. Вещь даёт окончание. Вся тема в одной строке.</p></div>
-      <div class="mcard" aria-hidden="true"><img src="../media/ph-tree.webp" alt="" width="600" height="750"><span class="tag">sein Baum <i>его дерево</i></span></div>
-      <div class="mcard" aria-hidden="true"><img src="../media/ph-meadow.webp" alt="" width="440" height="503"><span class="tag">ihre Wiese <i>её луг</i></span></div>
-      <div class="mcard" aria-hidden="true"><img src="../media/ph-plants.webp" alt="" width="440" height="503"><span class="tag">eure Pflanzen <i>ваши растения</i></span></div>
-      <div class="mcard" aria-hidden="true"><img src="../media/ph-park.webp" alt="" width="440" height="503"><span class="tag">Ihr Park <i>Ваш парк</i></span></div>
+      <div class="mcard" aria-hidden="true"><img src="../media/g-tree.webp" alt="" width="900" height="1100"><span class="tag">sein Baum <i>его дерево</i></span></div>
+      <div class="mcard" aria-hidden="true"><img src="../media/g-grass.webp" alt="" width="900" height="900"><span class="tag">ihre Wiese <i>её луг</i></span></div>
+      <div class="mcard" aria-hidden="true"><img src="../media/g-swirl.webp" alt="" width="900" height="900"><span class="tag">eure Pflanzen <i>ваши растения</i></span></div>
+      <div class="mcard" aria-hidden="true"><img src="../media/g-moss.webp" alt="" width="900" height="900"><span class="tag">Ihr Park <i>Ваш парк</i></span></div>
     </div>
   </div>
 </section>
@@ -778,10 +704,10 @@ section{padding-block:72px}
   </div>
   <div class="wrap">
     <div class="sgrid">
-      <div class="card img tall px"><img src="../media/ph-door.webp" alt="" width="620" height="775" loading="lazy" decoding="async">
+      <div class="card img tall px"><img src="../media/g-tree.webp" alt="" width="900" height="1100" loading="lazy">
         <div class="over"><p class="quote">Das ist meine Freundin.</p><p style="margin-top:6px">Первая неделя в Австрии. Знакомлю одногруппницу с соседом.</p></div>
       </div>
-      <div class="card img px"><img src="../media/ph-tulips.webp" alt="" width="560" height="448" loading="lazy" decoding="async">
+      <div class="card img px"><img src="../media/g-swirl.webp" alt="" width="900" height="900" loading="lazy">
         <a class="pillbtn" href="#ways"><svg class="ic"><use href="#i-arrow-down"/></svg>Разбор в конце</a>
       </div>
       <div class="card rv">
@@ -878,7 +804,7 @@ section{padding-block:72px}
         <svg class="dsvg" aria-hidden="true"><path class="p1"/><path class="p2"/></svg>
         <div class="who">
           <div class="ent own"><span class="av"><svg class="ic"><use href="#i-user"/></svg></span><b>Anna</b><small>sie · она</small></div>
-          <div class="ent th"><span class="av pic"><img src="../media/ph-dog.webp" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>der Hund</b><small>мужской род</small></div>
+          <div class="ent th"><span class="av"><svg class="ic"><use href="#i-dog"/></svg></span><b>der Hund</b><small>мужской род</small></div>
         </div>
         <p class="dres"><span class="r">ihr</span><span class="e empty"></span> Hund</p>
         <p class="dru">её собака. Не ihre.</p>
@@ -887,7 +813,7 @@ section{padding-block:72px}
         <svg class="dsvg" aria-hidden="true"><path class="p1"/><path class="p2"/></svg>
         <div class="who">
           <div class="ent own"><span class="av"><svg class="ic"><use href="#i-user"/></svg></span><b>Tom</b><small>er · он</small></div>
-          <div class="ent th"><span class="av pic"><img src="../media/ph-cat.webp" alt="" width="200" height="200" loading="lazy" decoding="async"></span><b>die Katze</b><small>женский род</small></div>
+          <div class="ent th"><span class="av"><svg class="ic"><use href="#i-cat"/></svg></span><b>die Katze</b><small>женский род</small></div>
         </div>
         <p class="dres"><span class="r">sein</span><span class="e">e</span> Katze</p>
         <p class="dru">его кошка. Том мужчина, а окончание женское.</p>
@@ -911,7 +837,7 @@ section{padding-block:72px}
         <div class="fam-big"><span class="m" id="famM">m</span><small>+</small>ein</div>
         <p>Одна буква спереди. Все окончания берутся у ein. Меняешь первую букву и получаешь нового хозяина.</p>
       </div>
-      <div class="fam-r px"><img src="../media/ph-valley.webp" alt="" width="620" height="775" loading="lazy" decoding="async">
+      <div class="fam-r px"><img src="../media/g-hills-dark.webp" alt="" width="1200" height="800" loading="lazy">
         <h4 id="famTitle">mein</h4>
         <p class="sub" id="famSub">мой · все формы</p>
         <div class="frows" id="frows">
@@ -1172,7 +1098,7 @@ section{padding-block:72px}
 <section class="outro" style="padding-top:0">
   <div class="wrap">
     <div class="grow">
-      <div class="img px"><img src="../media/ph-tree.webp" alt="" width="600" height="750" loading="lazy" decoding="async"></div>
+      <div class="img px"><img src="../media/g-tree.webp" alt="" width="900" height="1100" loading="lazy"></div>
       <div>
         <span class="badge"><svg class="ic"><use href="#i-sprout"/></svg>Финал</span>
         <h2 class="h2 sp">Тема твоя. Теперь держи её на губах.</h2>
@@ -1687,57 +1613,5 @@ function pInit(){
 if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', pInit); else pInit();
 </script>
 
-<script data-polish>
-(function(){
-  function go(){
-  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
-  var G=window.gsap, ST=window.ScrollTrigger, MP=window.MotionPathPlugin, calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(!G||!ST||calm) return;
-
-  /* the rule: owner sends the root down the cord, the thing sends the ending, they click together */
-  $$('.dcard').forEach(function(c,i){
-    var r=$('.dres .r',c), e=$('.dres .e',c), p1=$('.p1',c), p2=$('.p2',c), tl=null; if(!r||!e||!p1) return;
-    var fr=document.createElement('span'), fe=document.createElement('span');
-    fr.className='fly r'; fr.textContent=r.textContent; fe.className='fly e'+(e.textContent?'':' none'); fe.textContent=e.textContent;
-    [fr,fe].forEach(function(x){x.setAttribute('aria-hidden','true');c.appendChild(x)}); G.set([fr,fe],{autoAlpha:0});
-    function play(){
-      if(tl) tl.kill();
-      var L=p1.getTotalLength(), L2=p2.getTotalLength(), o={a:0,b:0};
-      function put(f,p,l,k){var q=p.getPointAtLength(l*k), q2=p.getPointAtLength(Math.min(l,l*k+3)); G.set(f,{x:q.x-f.offsetWidth/2,y:q.y-f.offsetHeight*(1-k*.6),rotation:(q2.x-q.x)*(1-k)*5})}
-      put(fr,p1,L,0); put(fe,p2,L2,0);
-      G.set([r,e],{opacity:0}); G.set(p1,{strokeDasharray:L,strokeDashoffset:L});
-      tl=G.timeline();
-      tl.fromTo($('.own .av',c),{scale:1},{scale:1.12,duration:.2,yoyo:true,repeat:1})
-        .to(p1,{strokeDashoffset:0,duration:.6,ease:'power2.inOut'},.15)
-        .fromTo(fr,{autoAlpha:0,scale:.5},{autoAlpha:1,scale:1,duration:.25},.3)
-        .to(o,{a:1,duration:.95,ease:'power2.in',onUpdate:function(){put(fr,p1,L,o.a)}},.45)
-        .set(fr,{autoAlpha:0}).set(r,{opacity:1}).fromTo(r,{rotation:-9,transformOrigin:'50% 0%'},{rotation:0,duration:1,ease:'elastic.out(1.1,.35)'})
-        .fromTo($('.th .av',c),{scale:1},{scale:1.12,duration:.2,yoyo:true,repeat:1},1.55)
-        .fromTo(fe,{autoAlpha:0,scale:.5},{autoAlpha:1,scale:1,duration:.25},1.7)
-        .to(o,{b:1,duration:.85,ease:'power2.in',onUpdate:function(){put(fe,p2,L2,o.b)}},1.85)
-        .set(fe,{autoAlpha:0}).set(e,{opacity:1}).fromTo(e,{x:16,scale:1.25},{x:0,scale:1,duration:.55,ease:'back.out(3)'}).fromTo(r,{x:-5},{x:0,duration:.5,ease:'back.out(3)'},'<');
-    }
-    c.style.cursor='pointer'; c.addEventListener('click',play);
-    ST.create({trigger:c,start:'top 62%',once:true,onEnter:function(){G.delayedCall(i%2&&innerWidth>759?1.1:.1,play)}});
-  });
-
-  /* tags hang on their photos and swing when the strip starts or gets touched */
-  var tags=$$('.mcard .tag');
-  G.fromTo(tags,{rotation:-26},{rotation:0,duration:1.6,ease:'elastic.out(1,.32)',stagger:.08,delay:.5});
-  $$('.mcard').forEach(function(m){ m.addEventListener('pointerenter',function(){ G.fromTo($('.tag',m),{rotation:-11},{rotation:0,duration:1.2,ease:'elastic.out(1,.3)',overwrite:true}) }) });
-
-  /* story photo opens like the neighbour's door */
-  var door=$('.sgrid .tall');
-  if(door) G.fromTo(door,{clipPath:'inset(0% 46% 0% 46% round 22px)'},{clipPath:'inset(0% 0% 0% 0% round 22px)',duration:1.1,ease:'power3.inOut',clearProps:'clipPath',scrollTrigger:{trigger:door,start:'top 78%',once:true}});
-  /* owners palette fills row by row */
-  G.fromTo('.pal .sw',{clipPath:'inset(0% 100% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:.6,ease:'power3.out',stagger:.07,clearProps:'clipPath',scrollTrigger:{trigger:'.pal',start:'top 80%',once:true}});
-
-  /* answers */
-  var q=$('.qz');
-  if(q) q.addEventListener('click',function(ev){ var b=ev.target.closest('.qo button'); if(!b) return; setTimeout(function(){ b.classList.contains('bad')?G.fromTo(b,{x:-8},{x:0,duration:.6,ease:'elastic.out(1.2,.3)'}):b.classList.contains('ok')&&G.fromTo(b,{scale:.96},{scale:1,duration:.5,ease:'back.out(3)'}) },30) });
-  }
-  document.readyState==='loading'?addEventListener('DOMContentLoaded',go):go();
-})();
-</script>
 </body>
 </html>
